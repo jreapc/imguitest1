@@ -138,14 +138,14 @@ static void glfw_error_callback(int error, const char* description)
 // Main code
 int main(int, char**)
 {
-
+/*
     JREAPLogContainer parser;
 
     if (!parser.loadFile("../../strvec1/JREAP_CHID_10_260507-1915.log", 9)) {
         std::cerr << "Error opening or reading log file.\n";
         return -1;
     }
-
+*/
     glfwSetErrorCallback(glfw_error_callback);
     if (!glfwInit())
         return 1;
@@ -316,7 +316,7 @@ int main(int, char**)
                 show_another_window = false;
             ImGui::End();
         }
-
+/*
         ImGui::Begin ("Dette er mitt testvindu");
 
         float tightPaddingY = -2.0f; 
@@ -334,13 +334,10 @@ int main(int, char**)
         }
         clipper.End();
         ImGui::PopStyleVar();
-
-        {
-            /* code */
-        }
+       ImGui::End();
+*/
         
-        ImGui::End();
-
+ 
         // Rendering
         ImGui::Render();
         int display_w, display_h;
